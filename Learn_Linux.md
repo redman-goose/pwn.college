@@ -40,9 +40,9 @@ ex:
 - "b" => block device file - hardware device that stores and loads blocks of data (hard drive)
 - "s" => unix socket - local network connection encapsulated in a file
 
-  ## "ln" the linking command
-    ln -s [Target] [Link_Name] <- symbolic/soft link
-      - relative paths
-    ln [Target] [Link_Name] <- hard link
-      - absolute paths
+## "ln" the linking command
+  ln -s [Target] [Link_Name] <- symbolic/soft link
+    - relative paths
+  ln [Target] [Link_Name] <- hard link
+    - absolute paths
   
