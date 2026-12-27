@@ -46,3 +46,6 @@ ex:
   ln [Target] [Link_Name] <- hard link
     - absolute paths
   
+## MAN Pages
+- Search with '/' and backward search with '?'
+  * 'n' to go to the next and 'N' to go to previous result
