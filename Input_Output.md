@@ -17,3 +17,8 @@ Resources =>
   - Chain FD's together for filtering
     ex. some_command > output.log 2> errors.log
     * takes some_command and puts it into output.log and any errors are redirected to errors.log
+
+## '<' redirecting output to input
+  ex. echo yo > message
+      cat message => yo
+      rev < message => oy
