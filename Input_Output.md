@@ -22,3 +22,8 @@ Resources =>
   ex. echo yo > message
       cat message => yo
       rev < message => oy
+
+## 'grepping' 
+  - Using '|' stdout from command goes left of pipe to right as stdint for command right of pipe
+  - Can redirect stderr to stdout with => 2>& 1
+      * then grep as normal stdout
